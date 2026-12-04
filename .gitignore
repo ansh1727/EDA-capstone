@@ -1,0 +1,13 @@
+data/raw/
+data/processed/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.spyproject/
+.DS_Store
+Thumbs.db
+# Large analysis output
+reports/eda_outputs/delivery_delays_over_30_days.csv

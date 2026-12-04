@@ -1,0 +1,8 @@
+assumption,value,unit
+COD transactions,334121.0,transactions
+share shifted to UPI,20.0,percent
+transactions shifted,66824.2,transactions
+saving_per_transaction_low,50.0,INR
+saving_per_transaction_high,100.0,INR
+estimated_annual_saving_low,3341210.0,INR
+estimated_annual_saving_high,6682420.0,INR

@@ -1,0 +1,8 @@
+metric,value
+total_records,2000000.0
+unique_customers,481901.0
+overall_return_rate_pct,15.02745
+assignment_revenue_inr,12410667521.42522
+COD_transactions,334121.0
+records_with_valid_delivery_days,1083799.0
+records_with_unknown_return_flag,0.0

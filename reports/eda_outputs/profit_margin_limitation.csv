@@ -1,0 +1,5 @@
+metric,value
+profit_margin_by_category,NOT CALCULABLE
+missing_field,cost_of_goods_sold (COGS)
+available_cost_fields,shipping_cost and gst_amount are present
+conclusion,Revenue minus shipping and GST is not profit without product cost.

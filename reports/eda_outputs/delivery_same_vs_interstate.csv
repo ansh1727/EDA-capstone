@@ -1,0 +1,3 @@
+shipping_type,delivered_records,average_delivery_days,median_delivery_days,std_delivery_days
+INTER-STATE / UNKNOWN,984094,69.8818669761222,14.0,84.18259416999867
+SAME STATE,99705,69.89555187804022,14.0,84.1950771922076

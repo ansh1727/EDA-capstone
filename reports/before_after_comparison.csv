@@ -1,0 +1,6 @@
+Metric,Before Cleaning,After Cleaning
+Total Rows,2030000,2000000
+Total Columns,30,62
+Exact Duplicate Rows,30000,0
+Duplicate Transaction IDs,30000,0
+Missing Values (All Columns),7430898,7589346

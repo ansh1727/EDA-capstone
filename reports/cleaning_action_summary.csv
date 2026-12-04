@@ -1,0 +1,25 @@
+Issue,Affected Records
+invalid_user_id,0
+invalid_product_price,0
+invalid_discount,190616
+final_price_mismatch,90429
+invalid_final_price,90718
+invalid_quantity,0
+invalid_delivery_date,516384
+delivery_days_mismatch,500163
+invalid_delivery_days,0
+return_reason_without_flag,0
+return_date_without_flag,0
+invalid_return_date,90882
+invalid_shipping_cost,10003
+invalid_gst,90718
+invalid_refund,13708
+refund_amount_mismatch,12463
+extreme_product_price,0
+high_product_price,0
+extreme_delivery_delay,499597
+extreme_session_duration,0
+zero_gst,0
+high_shipping_cost,0
+extreme_quantity,0
+invalid_session_duration,0

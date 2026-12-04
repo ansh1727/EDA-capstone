@@ -1,0 +1,7 @@
+metric,value
+valid_return_records,209667.0
+mean_days,74.66530736835077
+median_days,28.0
+80th_percentile_days,148.0
+returns_within_30_days,119447.0
+percent_returns_within_30_days,56.9698617331292

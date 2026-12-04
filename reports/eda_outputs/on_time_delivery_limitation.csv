@@ -1,0 +1,4 @@
+metric,value
+on_time_delivery_percentage,NOT CALCULABLE
+required_missing_field,promised_delivery_date or delivery_SLA
+conclusion,Actual delivery date alone cannot establish whether an order was on time.
