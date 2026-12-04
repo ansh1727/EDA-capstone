@@ -1,96 +1,142 @@
-# Indian E-Commerce Transaction Analysis (EDA Capstone)
+# 🇮🇳 Indian E-Commerce Transaction Analysis | EDA Capstone
 
-## Project Overview
+An end-to-end Exploratory Data Analysis (EDA) project focused on analysing approximately **2 million Indian e-commerce transactions** across 30 columns, covering January 2022 to December 2024.
 
-This project performs Exploratory Data Analysis (EDA) on an Indian e-commerce transaction dataset containing approximately 2 million records across 30 columns, covering January 2022 to December 2024.
+The project uses Python-based data analysis, statistical techniques, and data visualisation to uncover business insights into customer behaviour, product returns, delivery performance, payment preferences, regional revenue, and sales trends.
 
-The objective is to identify business insights related to product returns, delivery performance, payment preferences, regional revenue, product categories, customer behaviour and sales trends.
+---
 
-The project uses Python and its data analysis libraries to clean, analyse and visualise transaction data.
+## 📌 Table of Contents
 
-## Business Objectives
+- [Project Overview](#-project-overview)
+- [Business Objectives](#-business-objectives)
+- [Data Cleaning](#-data-cleaning)
+- [Technologies Used](#-technologies-used)
+- [Project Structure](#-project-structure)
+- [Installation and Setup](#-installation-and-setup)
+- [Key Analytical Considerations](#-key-analytical-considerations)
+- [Expected Outcomes](#-expected-outcomes)
+- [Author and Credits](#-author-and-credits)
 
-The analysis focuses on eight major areas:
+---
 
-1. **Return Analysis**
-   - Analyse return rates across product categories and states.
-   - Identify common return reasons.
-   - Examine the relationship between seller ratings and returns.
-   - Analyse the time taken for customers to return products.
+## 📊 Project Overview
 
-2. **Delivery Analysis**
-   - Compare delivery duration across states and categories.
-   - Compare same-state and inter-state deliveries.
-   - Examine monsoon-related delivery variations.
-   - Analyse delivery duration against customer ratings.
+The objective of this project is to perform comprehensive exploratory data analysis on a large-scale Indian e-commerce transaction dataset.
 
-3. **Payment Analysis**
-   - Identify popular payment methods.
-   - Compare payment preferences across states, segments and devices.
-   - Analyse return rates by payment mode.
-   - Estimate potential savings from shifting COD transactions to UPI.
+The analysis explores eight major business dimensions:
 
-4. **Regional Analysis**
-   - Identify top revenue-generating states.
-   - Compare average transaction value and customer counts.
-   - Analyse state-wise return rates.
-   - Identify potential regional growth opportunities.
+1. Product Return Analysis
+2. Delivery Performance Analysis
+3. Payment Behaviour Analysis
+4. Regional Revenue Analysis
+5. Product Category Analysis
+6. Customer Segmentation
+7. Time-Series Analysis
+8. Outlier Detection and Analysis
 
-5. **Product Category Analysis**
-   - Rank categories by revenue.
-   - Compare category-wise return rates and ratings.
-   - Examine shipping costs and monthly category trends.
+The findings aim to help understand business performance, identify operational challenges, and discover opportunities for improvement through data-driven insights.
 
-6. **Customer Segmentation**
-   - Analyse customer segments and spending patterns.
-   - Calculate repeat-customer rate.
-   - Compare loyalty members and non-members.
-   - Examine device preferences.
+---
 
-7. **Time-Series Analysis**
-   - Analyse monthly and yearly revenue trends.
-   - Calculate year-on-year revenue growth.
-   - Identify seasonal and weekday transaction patterns.
-   - Examine monthly return-rate trends.
+## 🎯 Business Objectives
 
-8. **Outlier Analysis**
-   - Investigate unusually high product prices.
-   - Identify long delivery durations and session times.
-   - Examine zero GST and negative shipping costs.
-   - Apply the IQR method to numerical variables.
+### 1. Product Return Analysis
 
-## Data Cleaning
+- Calculate return rates across product categories and states.
+- Identify the most common reasons for product returns.
+- Investigate the relationship between seller ratings and return rates.
+- Analyse the time taken by customers to return products.
 
-The raw dataset contains data quality issues such as:
+### 2. Delivery Performance Analysis
 
-- Missing values
-- Duplicate records
-- Inconsistent categorical values
-- Invalid numerical values
-- Incorrect date formats
-- Invalid delivery dates
-- Out-of-range ratings and discounts
-- Suspicious outliers
+- Compare delivery durations across different states and product categories.
+- Analyse same-state versus inter-state deliveries.
+- Investigate monsoon-related delivery variations.
+- Examine the relationship between delivery duration and customer ratings.
 
-A separate Python script, `data_cleaning.py`, performs the cleaning process.
+### 3. Payment Behaviour Analysis
 
-The final cleaned dataset retains the original 30 business columns. Temporary analysis and diagnostic columns are not included in the final cleaned CSV.
+- Identify the most popular payment methods.
+- Compare payment preferences across states, customer segments, and devices.
+- Analyse return rates across different payment modes.
+- Estimate potential savings from shifting Cash on Delivery (COD) transactions to UPI.
 
-## Technologies Used
+### 4. Regional Revenue Analysis
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- SciPy
-- Jupyter Notebook
-- Git and GitHub
+- Identify the highest revenue-generating states.
+- Compare average transaction values and customer counts.
+- Examine state-wise product return rates.
+- Identify potential regional growth opportunities.
 
-## Project Structure
+### 5. Product Category Analysis
+
+- Rank product categories based on revenue.
+- Compare category-wise return rates and customer ratings.
+- Analyse shipping costs across categories.
+- Identify monthly sales trends for different product categories.
+
+### 6. Customer Segmentation
+
+- Analyse customer segments and spending behaviour.
+- Calculate the repeat-customer rate.
+- Compare loyalty members with non-members.
+- Examine customer device preferences.
+
+### 7. Time-Series Analysis
+
+- Analyse monthly and yearly revenue trends.
+- Calculate year-over-year revenue growth.
+- Identify seasonal and weekday transaction patterns.
+- Examine monthly product return trends.
+
+### 8. Outlier Detection and Analysis
+
+- Investigate unusually high product prices.
+- Identify unusually long delivery durations and session times.
+- Examine zero GST values and negative shipping costs.
+- Apply the Interquartile Range (IQR) method to numerical variables.
+
+---
+
+## 🧹 Data Cleaning
+
+Data quality is essential for reliable analysis. The raw dataset contains several potential data quality issues.
+
+The separate `data_cleaning.py` script handles:
+
+- Missing value detection and treatment.
+- Duplicate record identification and removal.
+- Inconsistent categorical values.
+- Invalid numerical values.
+- Incorrect date formats.
+- Invalid delivery dates.
+- Out-of-range ratings and discount values.
+- Suspicious numerical outliers.
+
+The final cleaned dataset retains the original 30 business columns. Temporary diagnostic and analysis columns are excluded from the final cleaned CSV.
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology       | Purpose                             |
+| ---------------- | ----------------------------------- |
+| Python           | Core programming language           |
+| Pandas           | Data manipulation and analysis      |
+| NumPy            | Numerical computations              |
+| Matplotlib       | Data visualisation                  |
+| Seaborn          | Statistical visualisation           |
+| SciPy            | Statistical analysis                |
+| Jupyter Notebook | Interactive analysis                |
+| Git & GitHub     | Version control and project hosting |
+
+---
+
+## 📁 Project Structure
 
 ```text
-Indian-Ecommerce-EDA/
+EDA-capstone/
 │
 ├── README.md
 ├── .gitignore
@@ -112,81 +158,96 @@ Indian-Ecommerce-EDA/
     └── cleaning_report.pdf
 ```
 
-## How to Run the Project
+---
 
-### 1. Clone the repository
+## 🚀 Installation and Setup
 
-```bash
-git clone https://github.com/Aryan2531/EDA-capstone
-```
-
-### 2. Navigate to the project directory
+### Step 1: Clone the Repository
 
 ```bash
-cd Ecommerce_EDA_Capstone
+git clone https://github.com/ansh1727/EDA-capstone.git
 ```
 
-### 3. Install the required libraries
+### Step 2: Navigate to the Project Directory
+
+```bash
+cd EDA-capstone
+```
+
+### Step 3: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Add the dataset
+### Step 4: Add the Dataset
 
-Place the original dataset in:
+Place the original dataset inside:
 
 ```text
 data/raw/
 ```
 
-The raw dataset is not included in this repository because of its large size.
+**Note:** The raw dataset is not included in this repository due to its large file size.
 
-### 5. Run the data cleaning script
+### Step 5: Execute the Data Cleaning Script
 
 ```bash
 python scripts/data_cleaning.py
 ```
 
-Update the input and output file paths in the script according to your local folder structure.
+Update the input and output file paths in the script according to your local directory structure.
 
-### 6. Run the EDA notebook
+### Step 6: Run the EDA Notebook
 
-Open the following file in Jupyter Notebook:
+Open the following notebook using Jupyter Notebook:
 
 ```text
 notebooks/capstone-eda-analysis.ipynb
 ```
 
-Update the cleaned dataset path in the notebook and execute the cells sequentially.
-
-## Key Analytical Considerations
-
-- Revenue is calculated using the assignment formula: `final_price × quantity × 1.18`. The GST treatment of `final_price` should be verified.
-- True on-time delivery cannot be determined without a promised delivery date.
-- Actual profit margins cannot be calculated because cost of goods sold (COGS) is unavailable.
-- Historical customer spending is used as a customer value proxy, not predictive lifetime value.
-- Statistical association does not establish causation.
-
-## Project Outcomes
-
-The project aims to provide data-driven insights into:
-
-- Reducing product returns
-- Improving delivery operations
-- Understanding payment preferences
-- Identifying high-performing regions and categories
-- Improving customer retention
-- Understanding revenue and seasonal trends
-
-## Author
-
-Aryan Yadav
-
-CDAC – PGCP-DBDA
-
-**Project:** Indian E-Commerce Transaction Analysis
+Update the cleaned dataset path and execute the notebook cells sequentially.
 
 ---
 
-*This project was developed as an EDA capstone to apply Python-based data cleaning, statistical analysis and data visualisation techniques to a large transactional dataset.*
+## 📌 Key Analytical Considerations
+
+To ensure accurate interpretation of results, the following limitations and assumptions are considered:
+
+- **Revenue Calculation:** Revenue is calculated using the assignment formula: `final_price × quantity × 1.18`. The GST treatment of `final_price` should be verified.
+- **Delivery Performance:** True on-time delivery cannot be determined without a promised delivery date.
+- **Profitability:** Actual profit margins cannot be calculated because Cost of Goods Sold (COGS) is unavailable.
+- **Customer Lifetime Value:** Historical customer spending is used as a customer value proxy, not predictive lifetime value.
+- **Statistical Interpretation:** Statistical association does not necessarily establish causation.
+
+---
+
+## 📈 Expected Project Outcomes
+
+The analysis aims to generate actionable business insights that can help with:
+
+- Understanding and reducing product return rates.
+- Identifying delivery bottlenecks.
+- Improving payment method adoption.
+- Discovering high-performing regions and product categories.
+- Understanding customer retention and loyalty.
+- Identifying seasonal revenue patterns.
+- Supporting data-driven business decisions.
+
+---
+
+## 👨‍💻 Author and Credits
+
+**Repository Maintainer:** Ansh Pathak
+
+**Programme:** CDAC – PGCP-DBDA
+
+**Project:** Indian E-Commerce Transaction Analysis (EDA Capstone)
+
+**Original Project Credit:** Ansh Pathak
+
+**GitHub:** [Ansh Pathak](https://github.com/ansh1727)
+
+---
+
+*This repository maintains and presents an EDA capstone project focused on applying Python-based data cleaning, statistical analysis, and data visualisation techniques to large-scale e-commerce transactional data.*
